@@ -5,9 +5,9 @@
 ## About
 > 애견인이 되고 싶을 때, aDOGtion
 
-> ~~멍멍해 야옹해봐, aDOGtion~~
+> ~~멍멍아 야옹해봐, aDOGtion~~
 
-> ~~내 손안의 작은 강형욱.., aDOGtion~~
+> ~~내 손안의 작은 강형욱…, aDOGtion~~
 
 ---
 
