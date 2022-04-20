@@ -3,7 +3,7 @@
 [추후 랜딩 페이지 gif 업로드] 
 
 # About
-(한줄로 담백하게 서비스 설명)
+애견인이 되고 싶을 때, aDOGtion
 
 # Feature
 
