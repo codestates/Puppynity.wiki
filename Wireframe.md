@@ -28,4 +28,34 @@
 <br>
 ![Screen Shot 2022-04-20 at 5 05 42 PM](https://user-images.githubusercontent.com/91799861/164181087-1ca7238b-3e11-4b20-897c-ab937715bc22.png)
 <br>
-[]
+[MyPage]
+<br>
+![Screen Shot 2022-04-20 at 5 18 39 PM](https://user-images.githubusercontent.com/91799861/164183491-e2aff7ef-59af-4966-acb6-91129cbe5407.png)
+<br>
+[EditUserInfo] 내 정보를 수정할 수 있는 페이지.
+<br>
+![Screen Shot 2022-04-20 at 5 19 08 PM](https://user-images.githubusercontent.com/91799861/164183573-a61b032c-e020-495b-92f3-8fd4d2d0cc1f.png)
+<br>
+[FindPassword Component] 내 비밀번호를 잊어버렸을 때 재설정할 수 있는 기능을 담은 컴포넌트
+![Screen Shot 2022-04-20 at 5 14 44 PM](https://user-images.githubusercontent.com/91799861/164182672-6082fda9-75a9-4ea1-95a1-e9202a2d977f.png)
+<br>
+[Kennel_chat] Kennel 들의 정보를 볼 수 있고, 채팅을 연결할 수 있는 페이지.
+<br>
+![Screen Shot 2022-04-20 at 5 21 06 PM](https://user-images.githubusercontent.com/91799861/164183969-9f12651d-a24d-447a-a877-e2f5c0d83d63.png)
+<br>
+[chatroom] 각 kennel과 1:1로 채팅할 수 있는 채팅방. 
+<br>
+![Screen Shot 2022-04-20 at 5 21 54 PM](https://user-images.githubusercontent.com/91799861/164184126-940fed78-3cd6-4e46-b423-60ccb4a77d3a.png)
+<br>
+[Admin_kennel_manage] 관리자 권한 페이지로 웹사이트에 등록된 kennel 업체들의 정보를 수정 및 삭제할 수 있으며, 새로운 업체를 추가할 수 있는 페이지
+<br>
+![Screen Shot 2022-04-20 at 5 23 20 PM](https://user-images.githubusercontent.com/91799861/164184416-b51347b1-13f0-4c42-8a4b-f0e26b0c42c8.png)
+<br>
+[Edit_Kennel_info] 실질적으로 kennel 업체들의 정보를 수정 및 추가할 수 있는 기능을 수행하는 컴포넌트 
+<br>
+![Screen Shot 2022-04-20 at 5 26 22 PM](https://user-images.githubusercontent.com/91799861/164185018-3d1f007f-a60d-4d08-b8ec-9b92f43d0961.png)
+<br>
+[Hospital] 내 현재 위치를 기준으로 주변 동물 병원들을 리스트 형식으로 띄어주는 페이지
+<br> 
+![Screen Shot 2022-04-20 at 5 34 07 PM](https://user-images.githubusercontent.com/91799861/164186555-41790154-3acd-4ad0-92b2-cfdb59ab5614.png)
+
