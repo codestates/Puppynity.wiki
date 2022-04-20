@@ -1,8 +1,8 @@
 ## General
+- [Requirements](https://github.com/codestates/aDOGtion/wiki/Requirements)
 - [Team Rule](https://github.com/codestates/aDOGtion/wiki/team-rule)
 - [Tech Stacks](https://github.com/codestates/aDOGtion/wiki/Stack)
 - [Team Introduction](https://github.com/codestates/aDOGtion/wiki/Team-Introduction)
-- [Requirements](https://github.com/codestates/aDOGtion/wiki/Requirements)
 
 ## Client
 - [Client Flow Chart](https://github.com/codestates/aDOGtion/wiki/Flow-Chart)
