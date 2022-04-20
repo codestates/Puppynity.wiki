@@ -8,9 +8,12 @@
 * Javascript
 * Typescript
 * CSS
-* Threejs
-* React
+* React Hooks
+* React Custom Hooks
+* React Router Dom
 * Redux
+* Styled Component
+* Oauth
 # BackEnd
 * Cheerio
 * Javascript
