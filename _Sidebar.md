@@ -1,4 +1,4 @@
-[Home](https://github.com/codestates/aDOGtion/wiki)
+## [Home](https://github.com/codestates/aDOGtion/wiki)
 
 ## Client
 - [Client Flow Chart](https://github.com/codestates/aDOGtion/wiki/Flow-Chart)
