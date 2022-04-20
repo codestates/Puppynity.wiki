@@ -11,3 +11,4 @@
 ## Server
 - [DB schema](https://github.com/codestates/aDOGtion/wiki/DB-Schema)
 - [Wire frame](https://github.com/codestates/aDOGtion/wiki/Wireframe)
+- [API](https://github.com/codestates/aDOGtion/wiki/API)
