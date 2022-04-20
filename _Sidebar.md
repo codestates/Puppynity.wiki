@@ -1,9 +1,3 @@
-## General
-- [Requirements](https://github.com/codestates/aDOGtion/wiki/Requirements)
-- [Team Rule](https://github.com/codestates/aDOGtion/wiki/team-rule)
-- [Tech Stacks](https://github.com/codestates/aDOGtion/wiki/Stack)
-- [Team Introduction](https://github.com/codestates/aDOGtion/wiki/Team-Introduction)
-
 ## Client
 - [Client Flow Chart](https://github.com/codestates/aDOGtion/wiki/Flow-Chart)
 - [Wireframe](https://github.com/codestates/aDOGtion/wiki/Wireframe)
@@ -13,3 +7,9 @@
 - [DB schema](https://github.com/codestates/aDOGtion/wiki/DB-Schema)
 - [Wire frame](https://github.com/codestates/aDOGtion/wiki/Wireframe)
 - [API](https://github.com/codestates/aDOGtion/wiki/API)
+
+## General
+- [Requirements](https://github.com/codestates/aDOGtion/wiki/Requirements)
+- [Team Rule](https://github.com/codestates/aDOGtion/wiki/team-rule)
+- [Tech Stacks](https://github.com/codestates/aDOGtion/wiki/Stack)
+- [Team Introduction](https://github.com/codestates/aDOGtion/wiki/Team-Introduction)
