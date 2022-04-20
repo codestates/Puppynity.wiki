@@ -13,20 +13,20 @@
 * Redux
 # BackEnd
 * Cheerio
-* EJS
+* Javascript
+* Typescript
 * Expressjs
 * JWT
 * Nodejs
 * Nodemailer
-* Nodeschedule
-* MongoDB
-* Mongoose
-* Passportjs
-* Redis
+* Oauth
+* MySQL
+* Socket.io
+* Multer
+* Sequelize
 # Deploy
-* CloudFront
 * CodePipeline
 * EC2
-* MongoDB Atlas
+* RDS
 * Route 53
 * S3
