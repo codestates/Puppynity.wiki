@@ -1,6 +1,6 @@
 ## General
 - [Team rule](https://github.com/codestates/aDOGtion/wiki/team-rule)
-- [Tech Stacks](https://github.com/codestates/aDOGtion/wiki/tech-stacks)
+- [Tech Stacks](https://github.com/codestates/aDOGtion/wiki/Stacks)
 
 ## Client
 - [Client Flow Chart](https://github.com/codestates/aDOGtion/wiki/Flow-Chart)
