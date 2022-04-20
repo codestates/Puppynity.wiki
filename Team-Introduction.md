@@ -48,18 +48,19 @@
 
 - **Github id** : Github: https://github.com/joshuashin95
 - **Position** : Front-end
-- **Stack** : Axios, Styled Component, node js, express, React-Hooks, React-Router-Dom, Javascript
+- **Stack** : Axios, Styled Component, node js, React-Hooks, React custom-hooks, React-Router-Dom, Javascript, Typescript
 - **Contributions**
   - **Basic** 
-    - 프론트엔드 관련 task card 정리 및 milestone에 연결
+    - task card & milestone
     - 와이어 프레임
+    - flow chart
 
   - **Front**
-    - Login 페이지 구현
-    - Write 페이지 기능 구현
-    - Main 컴포넌트 
-    - Nav Bar 구현
-    - Edit_content 구현 (현재 삭제된 기능)
+    - ??
+    - ???
+    - ???
+    - ???
+    - ???
 
 
 
