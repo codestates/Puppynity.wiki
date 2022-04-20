@@ -1,5 +1,6 @@
 [전체 캡쳐]
-![Screen Shot 2022-04-20 at 4 25 07 PM](https://user-images.githubusercontent.com/91799861/164173681-db24efb4-49a1-4ffa-b013-2f61692ee352.png)
+![Screen Shot 2022-04-20 at 9 28 04 PM](https://user-images.githubusercontent.com/91799861/164230373-ebf27111-b796-4871-9a73-a62d1b33476e.png)
+
 ---
 [Main Page] Login 상태에 따라 렌더링 되는 컴포넌트가 다릅니다.
 ![Screen Shot 2022-04-20 at 4 29 34 PM](https://user-images.githubusercontent.com/91799861/164174395-0aaba0a8-189e-40f4-96a9-d8e6ed78121d.png)
