@@ -3,7 +3,7 @@
 [추후 랜딩 페이지 gif 업로드] 
 
 # About
-애견인이 되고 싶을 때, aDOGtion
+> 애견인이 되고 싶을 때, aDOGtion
 
 # Feature
 
