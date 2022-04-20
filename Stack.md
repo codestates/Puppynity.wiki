@@ -1,4 +1,4 @@
-[추후 스택 인포그래픽 업로드]
+![tech stack](https://user-images.githubusercontent.com/36724198/164183499-83b5725c-7471-41a7-803d-4867d21dbc97.png)
 
 [예시]
 # FrontEnd
