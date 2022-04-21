@@ -1,15 +1,13 @@
-[예시]
-
 ## ✅ General 
 
 ### Communication Guide
+
 - 서로 의견 교환할 때 핵심 내용만 전달하기
 - 명령조('-하세요','-해요') 와 같은 명령조 말 지양하고, '혹시', '괜찮을까요?', '어떨까요?' 와 같은 쿠션어 사용하여 상대방 배려하기
 - 한 명이 의견 제시했을 때 모든 사람의 의견을 종합하여 결정하기
-- 의견이 반반으로 갈릴 경우 중요도, 태스크 카드 일정을 고려하여 우선순위 정하기
+- 의견이 반반으로 갈릴 경우 중요도, 태스크 카드 일정을 고려하여 우선순위 정하기  
  ( 너무 시간이 오래 걸릴경우 팀장이 의견 종합하여 결정하기 )
-- 서로 감정이 상하거나 서운한 사항 있으면 담아두지 말고 바로바로 이야기 하기 
- 
+- 서로 감정이 상하거나 서운한 사항 있으면 담아두지 말고 바로바로 이야기 하기
 
 ### Issue Sharing Guide
 
@@ -22,14 +20,15 @@
 |시간|일정 내용|	세부|
 |:--:|:--:|:--:|
 |09:00	|standup	|전 날 추가 작업한 부분, 그 날 할 일 공유|
-|09:30	|develop	|
+|09:30	|develop	|오전 작업|
 |12:00	|lunch	|
 |13:00	|meeting	|오전 이슈, 팔로업(선택 사항)|
-|13:30	|develop	|
+|13:30	|develop	|오후 작업|
 |17:00	|devlog	|PR 검토 후 merge, 각자 issue card 작성 |
 |17:00	|code review|devlog 기반 공유|
 |18:00|	dinner	|
-|19:00	|develop|	
+|20:30	|develop|[월, 화, 목] 20:30 ~ 22:30 야간 작업|
+
 
 
 ---
@@ -37,11 +36,12 @@
 
 ### Git Rule
 - .gitignore에 node_modules, .env, package-lock.json 기재하기
+  - https 적용시 인증서도 목록에 추가
 - feature에서 분기되는 브랜치의 경우 feature/<기능|컴포넌트> 형식으로 작성하기
-- dev브랜치에서 feature브랜치 생성 후 feature 브랜치에서 작업하기
-- Pull Request만으로 dev 브랜치에 merge 하기 (dev와 master 브랜치에 직접 푸시하지 않기)
+- dev에서 feature 생성 후 feature에서 작업하기
+- 오전 미팅, 오후 코드 리뷰할 때, 작업 내용 공유하고 merge 진행
+- [upstream] dev에 merge할 때, Pull Request 하기 (직접 push X)
 - merge 후, 로컬과 원격에 있는 feature 브랜치 삭제하기
-- 개인 작업할 경우 다음날 09:00 전까지 dev 브랜치로 PR 보내기
 
 
 ### Git Workflow
@@ -54,24 +54,23 @@
 
 #### Member
 1. fork 후 로컬에 clone하기
-2. dev 브랜치를 기반으로 feature 브랜치 생성하기
-3. feature 브랜치에서 완성되면 해당 브랜치로 푸시하기
+2. 로컬에서 dev 브랜치를 기반으로 feature 브랜치 생성하기
+3. feature 브랜치에서 완성되면 [origin]에 해당 브랜치 푸시하기
 4. P/R을 upstream dev 브랜치로 요청하기
-5. (업데이트가 있을 때) upstream으로부터 pull하여 최신화된 정보 동기화하기
-
-
+5. (업데이트가 있을 때) [upstream]dev -> [local]dev pull하여 최신 정보 동기화하기
 
 ### Commit
 
 #### 올바른 커밋 메세지 작성 예
 ```js
-Server [ADD] login auth 
+[ADD] client main page  // Front-end 커밋 예시
+```
+```js
+[ADD] server login auth  // Back-end 커밋 예시
 ```
 
 #### Commit Message Rule
-- <작업 영역> [Commit Type] <작업 내용> 순서로 작성하기
-- 첫 글자와 커밋 타입은 대문자 사용하기
-- <작업 영역>에는 Server 인지 Client 인지 적기
+- [Commit Type] + <client> or <server> + <작업 내용> 순서로 작성하기
 - Commit Type 제외한 나머지 부분은 명사 사용하기(동명사, 관사 사용하지 말기)
 - 줄 바꿈을 통해서 제목과 본문을 구분하기
 
@@ -91,14 +90,19 @@ Server [ADD] login auth
 ---
 ## ✅ Stack Version
 
-- npm (8.1.0)
-- node (16.13.0)
+- npm (8.5.0)
+- node (16.14.2)
 - Front-end
-  - React (18.0.0)
-  - react-router-dom (6.3.0)
-  - styled-components (5.3.5)
-  - axios (0.26.1)
+  - React (17.x.x)
+    - typescript (4.6.3)
+    - react-router-dom (6.x.x)
+    - styled-components (5.3.5)
+    - redux (4.2.0)
+    - axios (0.26.1)
+
+
 - Back-end
+    - typescript (4.6.3)
     - bcrypt (5.0.1)
     - cookie-parser (1.4.6)
     - cors (2.8.5)
@@ -112,6 +116,11 @@ Server [ADD] login auth
     - sequelize (6.18.0)
     - sequelize-cli (6.4.1)
     - nodemon (2.0.15)
+    - cheerio (1.0.0-rc.10
+    - express-generator (4.16.1)
+    - body-parser (1.20.0)
+
+
 
 ---
 ## ✅ Code Style
@@ -119,13 +128,14 @@ Server [ADD] login auth
 ### Prettier format
 ```js
 {
-  "tabWidth": 2,
-  "endOfLine": "lf",
-  "arrowParens": "avoid",
-  "singleQuote": true,
-  "semi": true,
-  "trailingComma": "all",
-  "printWidth": 80
+  singleQuote: true,
+  semi: true,
+  useTabs: false,
+  tabWidth: 2,
+  trailingComma: 'all',
+  printWidth: 80,
+  arrowParens: 'avoid',
+  endOfLine: "auto",
 }
 ```
 
