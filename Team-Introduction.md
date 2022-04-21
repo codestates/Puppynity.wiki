@@ -7,8 +7,8 @@
 
 <div markdown="1">
 
-- **Github id** : 
-- **Position** : Full Stack
+- **Github id** : [bellamy828](https://github.com/bellamy828)
+- **Position** : Back-end
 - **Stack** : React, styled-component, css, mysql, express, node.js, sequelize, javascript, 
               jwt, axios, Morgan, git, Aws-ec2
 - **Contributions**
@@ -27,7 +27,7 @@
 
 <div markdown="1">
 
-- **Github id** : dokgojw
+- **Github id** : [dokgojw](https://github.com/dokgojw)
 - **Position** : Backend
 - **Stack** : JWT, OAuth, Express, Node.js, Sequelize, MySQL,AWS(RDS, EC2, S3, codePipeline,Route53) Javascipt, Typescript, Axios, Nodemailer, Multer, Cheerio
 - **Contributions**
@@ -46,7 +46,7 @@
 
 <div markdown="1">
 
-- **Github id** : Github: https://github.com/joshuashin95
+- **Github id** : [joshuashin95](https://github.com/joshuashin95)
 - **Position** : Front-end
 - **Stack** : Axios, Styled Component, node js, React-Hooks, React custom-hooks, React-Router-Dom, Javascript, Typescript
 - **Contributions**
@@ -72,7 +72,7 @@
 
 <div markdown="1">
 
-- **Github id** : hhorsekim https://github.com/hhorsekim
+- **Github id** : [hhorsekim](https://github.com/hhorsekim)
 - **Position** : Frontend
 - **Stack** : Axios, Styled Component, node js, express, React-Hooks, React-Router-Dom, Javascript, CSS
 - **Contributions**
