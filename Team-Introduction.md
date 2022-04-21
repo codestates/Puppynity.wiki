@@ -1,8 +1,8 @@
 [팀원 사진 추후 업로드 예정]
 
-[프로젝트 후반, contribution 업데이트 예정]
-
 ## 팀원 소개
+
+[프로젝트 후반, contribution 업데이트 예정]
 
 <details>
 <summary>정태영</summary>
