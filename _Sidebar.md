@@ -7,7 +7,7 @@
     - [API](https://github.com/codestates/aDOGtion/wiki/API)
     - [System Architecture](https://github.com/codestates/aDOGtion/wiki/System-Architecture)
   - General
-    - [Tech Stacks](https://github.com/codestates/aDOGtion/wiki/Stack)
     - [Requirements](https://github.com/codestates/aDOGtion/wiki/Requirements)
+    - [Tech Stacks](https://github.com/codestates/aDOGtion/wiki/Stack)
     - [Team Rule](https://github.com/codestates/aDOGtion/wiki/team-rule)
     - [Team Introduction](https://github.com/codestates/aDOGtion/wiki/Team-Introduction)
