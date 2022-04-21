@@ -27,9 +27,9 @@
 |17:00	|devlog	|PR 검토 후 merge, 각자 issue card 작성 |
 |17:00	|code review|devlog 기반 공유|
 |18:00|	dinner	|
-|20:30	|develop|[월, 화, 목] 20:30 ~ 22:30 야간 작업|
-
-
+|20:30	|develop|[월, 화, 목] 20:30 ~ 22:30 야간 작업|  
+  
+  
 ## ✅ Git
 
 ### Git Rule
