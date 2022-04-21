@@ -30,8 +30,6 @@
 |20:30	|develop|[월, 화, 목] 20:30 ~ 22:30 야간 작업|
 
 
-
----
 ## ✅ Git
 
 ### Git Rule
@@ -87,7 +85,6 @@
 |REVISE	|문서의 개정	|
 |RENAME	|폴더, 파일, 함수, 변수 이름 변경||	
 
----
 ## ✅ Stack Version
 
 - npm (8.5.0)
@@ -121,8 +118,6 @@
     - body-parser (1.20.0)
 
 
-
----
 ## ✅ Code Style
 
 ### Prettier format
