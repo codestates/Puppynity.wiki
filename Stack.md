@@ -1,3 +1,4 @@
+# 스택 인포그래픽 cheerio 빼야함
 
 ![My First Board](https://user-images.githubusercontent.com/36724198/164230588-7cb8473e-c01d-4605-8194-ce33ba1bfce3.jpg)
 
