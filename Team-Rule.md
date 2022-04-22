@@ -111,21 +111,22 @@
 |REVISE	|문서의 개정	|
 |RENAME	|폴더, 파일, 함수, 변수 이름 변경|
 
-#### PR Template
+### Pull Request
 
-- PR 작성 예
-  - 제목
-    ```
-    [ADD] client(server) main page component
-    ```
-  - 본문
-    ```
-    메인 페이지 컴포넌트 추가 
-    ```
+#### PR 작성 예
+- 제목
+  ```
+  [ADD] client(server) main page component
+  ```
+- 본문
+  ```
+  메인 페이지 컴포넌트 추가 
+  ```
 
-- 반영 브랜치
-  1. local에서 각 `origin` repository의 `feature/<추가된 기능>` branch로 push
-  2. push 된 branch를 `upstream` repository의 `dev` branch로 PR
+#### 반영 브랜치  
+
+1. local에서 각 `origin` repository의 `feature/<추가된 기능>` branch로 push
+2. push 된 branch를 `upstream` repository의 `dev` branch로 PR
 
 ## ✅ Stack Version
 
