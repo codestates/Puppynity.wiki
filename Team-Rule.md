@@ -29,7 +29,32 @@
 |17:00	|devlog	|PR 검토 후 merge, 각자 issue card 작성 |
 |17:00	|code review|devlog 기반 공유|
 |18:00|	dinner	|
-|20:30	|develop|[월, 화, 목] 20:30 ~ 22:30 야간 작업|  
+|20:30	|develop|[월, 화, 목] 20:30 ~ 22:30 야간 협업|  
+
+### Issue Template
+
+- Issue 제목
+```
+[TASK] 이슈 내용 요약
+```
+
+- Issue 내용 
+  - Group
+    - `client`, `server` 중 명시 
+  - Type
+    - `feature`: 기능 추가 
+    - `bug`: 버그 수정 
+    - `delete`: 기능 삭제
+  - Detail 
+    - 작업 내용 요약 기재 
+  - TODO
+    - 진행할 작업 기능 단위로 나열 
+  - 예상 소요 시간
+    - `3H`, `3.5H` 시간 단위로 기재
+- Label
+  - 예상 소요 시간: `E: 1h`
+  - 그룹: `client`, `server`
+  - 긴급도: `High`, `Middle`, `Low`
 
 ## ✅ Git
 
@@ -84,7 +109,23 @@
 |REFACTOR	|코드 리팩터링	|	
 |IMPROVE	|호환성, 테스트 커버리지, 성능, 검증 기능, 접근성 등 향상	|
 |REVISE	|문서의 개정	|
-|RENAME	|폴더, 파일, 함수, 변수 이름 변경||	
+|RENAME	|폴더, 파일, 함수, 변수 이름 변경|
+
+#### PR Template
+
+- PR 작성 예
+  - 제목
+    ```
+    [ADD] client(server) main page component
+    ```
+  - 본문
+    ```
+    메인 페이지 컴포넌트 추가 
+    ```
+
+- 반영 브랜치
+  1. local에서 각 `origin` repository의 `feature/<추가된 기능>` branch로 push
+  2. push 된 branch를 `upstream` repository의 `dev` branch로 PR
 
 ## ✅ Stack Version
 
