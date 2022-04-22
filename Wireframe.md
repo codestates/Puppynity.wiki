@@ -3,9 +3,6 @@
 
 ---
 
-[Survey Page] 데모 버전의 Kick 기능인 "나에게 맞는 견종 추천" 설문조사 기능을 수행하는 페이지입니다. 
-![1 랜딩페이지](https://user-images.githubusercontent.com/93635938/164232218-869a0f5d-2b3c-4d25-a295-0dfb514c6c2f.png)
-<br>
 [Main Page] Login 상태에 따라 렌더링 되는 컴포넌트가 다릅니다.
 ![2 메인페이지](https://user-images.githubusercontent.com/93635938/164234210-f4304bd3-035a-402d-9ccd-a51518c54497.png)
 <br>
