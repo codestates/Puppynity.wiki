@@ -16,7 +16,6 @@
 * Styled Component
 * Oauth
 # BackEnd
-* Cheerio
 * Javascript
 * Typescript
 * Expressjs
