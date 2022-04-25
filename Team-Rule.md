@@ -166,14 +166,15 @@
 ### Prettier format
 ```js
 {
-  "parser": "typescript",
+  "parser": "typescript",  
   "singleQuote": true,
   "semi": true,
   "useTabs": false,
   "tabWidth": 2,
   "trailingComma": "all",
   "printWidth": 120,
-  "arrowParens": "always"
+  "arrowParens": "always",
+  "endOfLine": "auto"
 }
 ```
 
