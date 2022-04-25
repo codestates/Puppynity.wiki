@@ -1,51 +1,64 @@
 [전체 캡쳐]
-![18 total](https://user-images.githubusercontent.com/93635938/164234260-ac808d7a-598d-4dbe-a609-057c102818f8.png)
+![Screen Shot 2022-04-25 at 1 37 09 PM](https://user-images.githubusercontent.com/91799861/165021713-716f8371-f93c-4b16-8c33-b3c1605ac03d.png)
+<br>
+**advanced**
+![Screen Shot 2022-04-25 at 1 38 00 PM](https://user-images.githubusercontent.com/91799861/165021794-92d2ba7b-2eaa-45d7-aa17-d5808834f9e8.png)
+
 
 ---
 
-[Main Page] Login 상태에 따라 렌더링 되는 컴포넌트가 다릅니다.
-![2 메인페이지](https://user-images.githubusercontent.com/93635938/164234210-f4304bd3-035a-402d-9ccd-a51518c54497.png)
+[Main Page] 웹사이트 접속 시 바로 보여지는 메인 페이지.
+<br>
+![Screen Shot 2022-04-25 at 1 39 01 PM](https://user-images.githubusercontent.com/91799861/165021883-addd7c06-9b3f-40f8-ab44-bc15ebd65345.png)
 <br>
 [Community Page] 회원가입 완료된 회원들이 게시물을 올릴 수 있는 커뮤니티 게시판. 
-![3 커뮤니티페이지](https://user-images.githubusercontent.com/93635938/164232497-10a616f3-0792-4ad5-a17f-e6598f0530a5.png)
 <br>
-[Hospital] 내 현재 위치를 기준으로 주변 동물 병원들을 리스트 형식으로 띄어주는 페이지
-![4 동물병원페이지](https://user-images.githubusercontent.com/93635938/164233107-f1497868-7440-4039-b33e-d1ed5f982a95.png)
+![Screen Shot 2022-04-25 at 1 46 37 PM](https://user-images.githubusercontent.com/91799861/165022485-f6821bef-7ed6-4b9c-9edf-b1b61b54b2bc.png)
 <br>
-[Kennel_chat] Kennel 들의 정보를 볼 수 있고, 채팅을 연결할 수 있는 페이지.
-![5 제휴 켄넬 페이지](https://user-images.githubusercontent.com/93635938/164232853-22eb72ab-f160-49dd-9c71-691de5a46d91.png)
+[Contents_upload] 게시판에 컨텐츠를 올리는 기능을 수행하는 컴포넌트. 
 <br>
-[chatroom] 각 kennel과 1:1로 채팅할 수 있는 채팅방. 
-![6 채팅페이지](https://user-images.githubusercontent.com/93635938/164233914-491c32f9-6e5f-45f9-bc15-efd5b6449852.png)
+![Screen Shot 2022-04-25 at 1 40 20 PM](https://user-images.githubusercontent.com/91799861/165022000-29084a58-6a56-45fb-a098-7454bca01e05.png)
 <br>
-[MyPage]
-![7 마이페이지](https://user-images.githubusercontent.com/93635938/164232669-b14b3eff-83c6-40e6-a9d6-8608f149f2a2.png)
+[Contents_detail] 게시판에서 게시물 클릭 시 해당 게시물을 확대해서 보여지는 페이지.
 <br>
-[Survey Result] 설문조사 결과를 띄어주는 페이지입니다. <br>
-![8 결과페이지](https://user-images.githubusercontent.com/93635938/164232278-e394aa5d-f6e0-4d98-b60d-fdba64f049a9.png)
+![Screen Shot 2022-04-25 at 1 47 05 PM](https://user-images.githubusercontent.com/91799861/165022552-9a8eaf69-7753-4aa0-93be-fcfe1a60554c.png)
 <br>
-[Login]로그인 기능을 수행하는 페이지입니다. <br>
-![9 로그인페이지](https://user-images.githubusercontent.com/93635938/164232355-b9a4ac60-a031-4a21-a332-c0bee68858e8.png)
+[Login] 로그인 페이지
 <br>
-[Signin] 회원 가입 기능! <br>
-![10 회원가입페이지](https://user-images.githubusercontent.com/93635938/164232400-e8db6f8d-ccaa-44fa-8e73-4c4df83a2a02.png)
+![Screen Shot 2022-04-25 at 1 49 45 PM](https://user-images.githubusercontent.com/91799861/165022774-87ffa7d3-7436-4feb-83b1-71ab37fb06ef.png)
 <br>
-[Content-detail] 게시판에서 게시물 클릭시 더 크게 게시물 및 댓글, 좋아요 여부를 볼 수 있는 기능 제공
-![11 컨텐츠디테일페이지](https://user-images.githubusercontent.com/93635938/164232613-b7c99b36-181e-431f-8122-910b2b37870e.png)
+[Signup] 회원가입 페이지
 <br>
-[Upload content & Edit content] 커뮤니티 게시판에 게시물을 올리는 기능과 수정하는 기능을 수행하는 컴포넌트. 
-![12 컨텐츠업로드페이지](https://user-images.githubusercontent.com/93635938/164232563-df51fbe2-aa0b-4c05-a910-69c021aed2cb.png)
+![Screen Shot 2022-04-25 at 1 50 14 PM](https://user-images.githubusercontent.com/91799861/165022821-bad56a18-3284-4ceb-8698-08bcbff127a7.png)
 <br>
-[EditUserInfo] 내 정보를 수정할 수 있는 페이지.
-![13 내정보수정페이지](https://user-images.githubusercontent.com/93635938/164232728-04aac47f-3f1b-45cb-b719-59d5686c3460.png)
+[Mypage] 로그인한 유저의 정보를 보여주는 페이지.
 <br>
-[FindPassword Component] 내 비밀번호를 잊어버렸을 때 재설정할 수 있는 기능을 담은 컴포넌트
-![14 비밀번호찾기페이지](https://user-images.githubusercontent.com/93635938/164232779-084373c6-0f5b-4c1c-becb-6f3d74c498f2.png)
+![Screen Shot 2022-04-25 at 1 50 53 PM](https://user-images.githubusercontent.com/91799861/165022886-4409eb50-dd05-4511-bb8d-52c558ef16f1.png)
 <br>
-[Admin_kennel_manage] 관리자 권한 페이지로 웹사이트에 등록된 kennel 업체들의 정보를 수정 및 삭제할 수 있으며, 새로운 업체를 추가할 수 있는 페이지
-![15 켄넬관리자페이지](https://user-images.githubusercontent.com/93635938/164233032-0cb20a4e-1ed0-4a38-af69-85ab4f816215.png)
+[Edit_userinfo] 로그인 되어있는 유저의 정보를 수정할 수 있는 페이지.
 <br>
-[Edit_Kennel_info] 실질적으로 kennel 업체들의 정보를 수정 및 추가할 수 있는 기능을 수행하는 컴포넌트 
-![16 켄넬 추가 수정 페이지](https://user-images.githubusercontent.com/93635938/164233064-b0e82f7c-aca5-49be-ad76-c8395f1b064d.png)
+![Screen Shot 2022-04-25 at 1 52 27 PM](https://user-images.githubusercontent.com/91799861/165023016-a3f76048-aafc-40a3-b66f-6e5576cde313.png)
 <br>
+[Nav + Footer] 네비게이션 바 + Footer 컴포넌트
+<br>
+![Screen Shot 2022-04-25 at 1 54 23 PM](https://user-images.githubusercontent.com/91799861/165023182-fa12aee6-dae5-4d6f-97ee-2f12d9df9692.png)
+
+---
+### Advanced
+[Chat_list] 다른 커뮤니티 이용자들과의 대화가 리스트 형식으로 불러와지는 페이지.
+<br>
+![Screen Shot 2022-04-25 at 2 06 36 PM](https://user-images.githubusercontent.com/91799861/165024190-a8469b6f-6087-4f28-b3ea-26d89bd9c445.png)
+<br>
+
+[User_chat] 다른 사용자와의 1:1 채팅방
+<br>
+![Screen Shot 2022-04-25 at 2 08 15 PM](https://user-images.githubusercontent.com/91799861/165024324-4b95c812-eea2-4d84-816e-d80faeeea8d3.png)
+<br>
+[Map] 카카오맵 api를 이용해 주변에 반려견과 함께 갈 수 있는 장소들을 보여주는 페이지. 
+<br>
+![Screen Shot 2022-04-25 at 2 08 39 PM](https://user-images.githubusercontent.com/91799861/165024350-fd62c372-bcae-4f73-ab0f-e0b7597e6f8d.png)
+<br>
+[Walk] 강아지와 함께 산책한 날을 캘린더에 마크해서 한 달에 반려견과 얼마나 같이 시간을 보냈는지 알게 해주는 페이지. 
+<br>
+![Screen Shot 2022-04-25 at 2 09 11 PM](https://user-images.githubusercontent.com/91799861/165024380-fb5f2e0c-fb29-4878-8672-a10ef9f9d663.png)
 
