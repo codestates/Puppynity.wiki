@@ -1,5 +1,6 @@
 [전체 캡쳐]
-![Screen Shot 2022-04-25 at 1 37 09 PM](https://user-images.githubusercontent.com/91799861/165021713-716f8371-f93c-4b16-8c33-b3c1605ac03d.png)
+![Screen Shot 2022-04-25 at 2 28 22 PM](https://user-images.githubusercontent.com/91799861/165026003-59775f5b-ac5b-4ce3-9ac5-fc254e863709.png)
+
 <br>
 **advanced**
 ![Screen Shot 2022-04-25 at 1 38 00 PM](https://user-images.githubusercontent.com/91799861/165021794-92d2ba7b-2eaa-45d7-aa17-d5808834f9e8.png)
