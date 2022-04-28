@@ -174,7 +174,6 @@ ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 
 ### Prettier format
 ```js
 {
-  "parser": "typescript",  
   "singleQuote": true,
   "semi": true,
   "useTabs": false,
