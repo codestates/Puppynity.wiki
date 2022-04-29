@@ -112,11 +112,13 @@
 |RENAME	|폴더, 파일, 함수, 변수 이름 변경|
 
 ### Pull Request
+- 작업중, 리뷰 가능 여부 명시 
+    - 제목 맨 앞에 아직 코드를 작성 중일 때에는 `[WiP]` 표기 (Work in Progress)
 
 - PR 제목 예시
-```
-[Client] / #88 / edit: readme
-```
+  ```
+  [Client] / #88 / edit: readme
+  ```
 - PR 본문 예시 
 ```
 ### PR 타입(하나 이상의 PR 타입을 선택해주세요)
