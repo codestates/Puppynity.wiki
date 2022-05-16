@@ -76,8 +76,7 @@
 
 - **Github id** : [hhorsekim](https://github.com/hhorsekim)
 - **Position** : Frontend
-- **Stack** : Axios, Styled Component, node js, express, React-Hooks, React-Router-Dom, Javascript, CSS
-- **Contributions**
+- **Stack** : React, Redux, TypeScript, JavaScript, Axios, Styled-Component, CSS
   - **Basic** 
     - 와이어프레임 작성
     - 웹페이지 디자인
