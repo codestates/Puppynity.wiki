@@ -80,10 +80,14 @@
 - **Contributions**
   - **Basic** 
     - 와이어프레임 작성
+    - 웹페이지 디자인
+    - 로고 디자인
   - **Front**
-    - Signup 구현
-    - Mypage 구현
+    - 회원가입 CRUD 구현
+    - 마이페이지 구현
     - API 기반 Nav Bar Routing 구현
+    - Socket.io 활용한 실시간 채팅 구현
+    - Nodemailer 활용, 이메일 인증 구현
 
 </div>
 </details>
