@@ -1,6 +1,5 @@
 ## Project
-
-[추후 랜딩 페이지 gif 업로드] 
+![랜딩페이지 (3)](https://user-images.githubusercontent.com/93635938/168770631-8b83858a-6671-46c2-8726-cc0ecedf58a3.gif)
 
 ## About
 
