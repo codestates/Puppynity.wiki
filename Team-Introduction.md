@@ -36,9 +36,9 @@
   - **Basic** 
     - API 작성, 시스템 아키텍처 구성, 배포 환경 기획
   - **Front**
-    - ??
+    - Socket.io 활용한 실시간 채팅 구현
   - **Back**
-    - EC2, S3, RDS, MySQL 연동 및 배포, API 구성, JWT 토큰 설정
+    - EC2, S3, RDS, MySQL 연동 및 배포, API 구성, JWT 토큰 설정, Socket.io 활용한 실시간 채팅 구현, Nodemailer 활용, 이메일 인증 구현
 
 </div>
 </details>
