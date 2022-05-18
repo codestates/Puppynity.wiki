@@ -31,7 +31,7 @@
 
 - **Github id** : [dokgojw](https://github.com/dokgojw)
 - **Position** : Backend
-- **Stack** : JWT, OAuth, Express, Node.js, Sequelize, MySQL,AWS(RDS, EC2, S3, codePipeline,Route53) Javascipt, Typescript, Axios, Nodemailer, Multer
+- **Stack** : JWT, OAuth, Express, Node.js, Sequelize, MySQL,AWS(RDS, EC2, S3, ACM, Route53, cloudFront) Javascipt, Typescript, Axios, Nodemailer, Multer
 - **Contributions**
   - **Basic** 
     - API 작성, 시스템 아키텍처 구성, 배포 환경 기획
