@@ -1,6 +1,6 @@
 ## Project
 ![랜딩페이지 (3)](https://user-images.githubusercontent.com/93635938/168770631-8b83858a-6671-46c2-8726-cc0ecedf58a3.gif)  
-[배포 링크](https://puppynity.gq/)
+[배포 링크(https://puppynity.gq/)](https://puppynity.gq/)
 ## About
 
 **'Puppynity'는 강아지 반려 일상과 정보를 공유하고, 실시간 채팅이 가능하며,  
