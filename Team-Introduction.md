@@ -10,16 +10,40 @@
 <div markdown="1">
 
 - **Github id** : [bellamy828](https://github.com/bellamy828)
-- **Position** : Back-end
-- **Stack** : React, styled-component, css, mysql, express, node.js, sequelize, javascript, 
-              jwt, axios, Morgan, git, Aws-ec2
+- **Position** : Full-Stack
+- **Stack**
+  - Back-end: `Type-ORM`, `Express`, `MySQL`
+  - Front-end: `React`, `React-hooks`, `Styled-component`
 - **Contributions**
-  - **Basic** 
-    - wiki작성
-  - **Front**
-    - 개발 초기환경 세팅
-  - **Back**
-    - 개발 초기환경 세팅
+  - SR
+    - 서비스 기획 전반
+    - DB Schema 구성
+    - REST API 문서 작성
+    - 위키 작성
+  - Back-end
+    - 개발 환경 세팅
+        - `Exprss` 사용하여 서버 구현(MVC)
+        - `Type-ORM`을 사용하여 mySQL 데이터베이스 구축 및 관리
+    - 데이터 CRUD
+        - 회원 정보, 게시물, 댓글, 좋아요 CRUD
+        - 게시물 제목 & 본문 통합 검색
+        - 게시물 목록 페이지네이션
+        - `multer` 사용하여 image 파일 업로드
+    - 인증
+        - `jwt` 사용한 토큰 기반 인증
+        - 카카오 소셜 로그인
+  - Front-end
+    - BareMinimum CRUD 에러 핸들링
+    - 이미지 파일 업로드 구현
+    - 게시물 좋아요
+        - 게시물 좋아요 구현
+        - 좋아요 한 게시물 보기 구현
+    - 커뮤니티
+        - 인피니티 스크롤 구현
+        - 제목 & 본문 통함 검색 구현
+    - 인증
+        - 토큰 기반 인증 로직 구현(공동)
+        - 카카오 소셜 로그인 구현
 
 </div>
 </details>
